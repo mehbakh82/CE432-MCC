@@ -1,0 +1,19 @@
+Prime Number Checker - Performance Analysis
+==========================================
+
+Number: 10
+----------------------------------------
+Single-threaded:
+  Is Prime: No
+  Divisor Count: 4
+  Time: 0.000000 seconds
+
+Multi-threaded Results:
+Threads | Time (sec) | Speedup | Efficiency
+--------|------------|---------|------------
+      2 |   0.000032 |    0.00x |       0.0%
+      4 |   0.000046 |    0.00x |       0.0%
+      8 |   0.000087 |    0.00x |       0.0%
+     16 |   0.000172 |    0.00x |       0.0%
+     32 |   0.000340 |    0.00x |       0.0%
+     64 |   0.000671 |    0.00x |       0.0%

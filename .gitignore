@@ -1,0 +1,10 @@
+.DS_Store
+**/.DS_Store
+
+# Build artifacts
+*.o
+prime_checker
+hash_pipeline
+HW2_MCC_030402
+HW3_MCC_030402
+MCC_030402_exe

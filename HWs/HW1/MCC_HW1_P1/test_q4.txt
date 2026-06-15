@@ -1,0 +1,497 @@
+Testing Question 4: Crossover point analysis
+--------------------------------------------
+
+========================================
+Testing number: 10
+========================================
+
+Single-threaded execution:
+  Is Prime: No
+  Divisor Count: 4
+  Execution Time: 0.000000 seconds
+
+Multi-threaded with 2 threads:
+  Is Prime: No
+  Divisor Count: 4
+  Execution Time: 0.000038 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+Multi-threaded with 4 threads:
+  Is Prime: No
+  Divisor Count: 4
+  Execution Time: 0.000043 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+Multi-threaded with 8 threads:
+  Is Prime: No
+  Divisor Count: 4
+  Execution Time: 0.000092 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+Multi-threaded with 16 threads:
+  Is Prime: No
+  Divisor Count: 4
+  Execution Time: 0.000172 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+Multi-threaded with 32 threads:
+  Is Prime: No
+  Divisor Count: 4
+  Execution Time: 0.000375 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+Multi-threaded with 64 threads:
+  Is Prime: No
+  Divisor Count: 4
+  Execution Time: 0.000700 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+========================================
+Results saved to prime_results.txt
+========================================
+
+========================================
+Testing number: 50
+========================================
+
+Single-threaded execution:
+  Is Prime: No
+  Divisor Count: 6
+  Execution Time: 0.000000 seconds
+
+Multi-threaded with 2 threads:
+  Is Prime: No
+  Divisor Count: 6
+  Execution Time: 0.000033 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+Multi-threaded with 4 threads:
+  Is Prime: No
+  Divisor Count: 6
+  Execution Time: 0.000038 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+Multi-threaded with 8 threads:
+  Is Prime: No
+  Divisor Count: 6
+  Execution Time: 0.000074 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+Multi-threaded with 16 threads:
+  Is Prime: No
+  Divisor Count: 6
+  Execution Time: 0.000152 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+Multi-threaded with 32 threads:
+  Is Prime: No
+  Divisor Count: 6
+  Execution Time: 0.000304 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+Multi-threaded with 64 threads:
+  Is Prime: No
+  Divisor Count: 6
+  Execution Time: 0.000599 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+========================================
+Results saved to prime_results.txt
+========================================
+
+========================================
+Testing number: 100
+========================================
+
+Single-threaded execution:
+  Is Prime: No
+  Divisor Count: 9
+  Execution Time: 0.000000 seconds
+
+Multi-threaded with 2 threads:
+  Is Prime: No
+  Divisor Count: 9
+  Execution Time: 0.000035 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+Multi-threaded with 4 threads:
+  Is Prime: No
+  Divisor Count: 9
+  Execution Time: 0.000039 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+Multi-threaded with 8 threads:
+  Is Prime: No
+  Divisor Count: 9
+  Execution Time: 0.000071 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+Multi-threaded with 16 threads:
+  Is Prime: No
+  Divisor Count: 9
+  Execution Time: 0.000147 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+Multi-threaded with 32 threads:
+  Is Prime: No
+  Divisor Count: 9
+  Execution Time: 0.000296 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+Multi-threaded with 64 threads:
+  Is Prime: No
+  Divisor Count: 9
+  Execution Time: 0.000611 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+========================================
+Results saved to prime_results.txt
+========================================
+
+========================================
+Testing number: 500
+========================================
+
+Single-threaded execution:
+  Is Prime: No
+  Divisor Count: 12
+  Execution Time: 0.000000 seconds
+
+Multi-threaded with 2 threads:
+  Is Prime: No
+  Divisor Count: 12
+  Execution Time: 0.000037 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+Multi-threaded with 4 threads:
+  Is Prime: No
+  Divisor Count: 12
+  Execution Time: 0.000038 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+Multi-threaded with 8 threads:
+  Is Prime: No
+  Divisor Count: 12
+  Execution Time: 0.000076 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+Multi-threaded with 16 threads:
+  Is Prime: No
+  Divisor Count: 12
+  Execution Time: 0.000152 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+Multi-threaded with 32 threads:
+  Is Prime: No
+  Divisor Count: 12
+  Execution Time: 0.000299 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+Multi-threaded with 64 threads:
+  Is Prime: No
+  Divisor Count: 12
+  Execution Time: 0.000628 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+========================================
+Results saved to prime_results.txt
+========================================
+
+========================================
+Testing number: 1000
+========================================
+
+Single-threaded execution:
+  Is Prime: No
+  Divisor Count: 16
+  Execution Time: 0.000001 seconds
+
+Multi-threaded with 2 threads:
+  Is Prime: No
+  Divisor Count: 16
+  Execution Time: 0.000036 seconds
+  Speedup: 0.03x
+  Efficiency: 1.4%
+
+Multi-threaded with 4 threads:
+  Is Prime: No
+  Divisor Count: 16
+  Execution Time: 0.000042 seconds
+  Speedup: 0.02x
+  Efficiency: 0.6%
+
+Multi-threaded with 8 threads:
+  Is Prime: No
+  Divisor Count: 16
+  Execution Time: 0.000069 seconds
+  Speedup: 0.01x
+  Efficiency: 0.2%
+
+Multi-threaded with 16 threads:
+  Is Prime: No
+  Divisor Count: 16
+  Execution Time: 0.000153 seconds
+  Speedup: 0.01x
+  Efficiency: 0.0%
+
+Multi-threaded with 32 threads:
+  Is Prime: No
+  Divisor Count: 16
+  Execution Time: 0.000308 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+Multi-threaded with 64 threads:
+  Is Prime: No
+  Divisor Count: 16
+  Execution Time: 0.000609 seconds
+  Speedup: 0.00x
+  Efficiency: 0.0%
+
+========================================
+Results saved to prime_results.txt
+========================================
+
+========================================
+Testing number: 5000
+========================================
+
+Single-threaded execution:
+  Is Prime: No
+  Divisor Count: 20
+  Execution Time: 0.000004 seconds
+
+Multi-threaded with 2 threads:
+  Is Prime: No
+  Divisor Count: 20
+  Execution Time: 0.000041 seconds
+  Speedup: 0.10x
+  Efficiency: 4.9%
+
+Multi-threaded with 4 threads:
+  Is Prime: No
+  Divisor Count: 20
+  Execution Time: 0.000044 seconds
+  Speedup: 0.09x
+  Efficiency: 2.3%
+
+Multi-threaded with 8 threads:
+  Is Prime: No
+  Divisor Count: 20
+  Execution Time: 0.000073 seconds
+  Speedup: 0.05x
+  Efficiency: 0.7%
+
+Multi-threaded with 16 threads:
+  Is Prime: No
+  Divisor Count: 20
+  Execution Time: 0.000148 seconds
+  Speedup: 0.03x
+  Efficiency: 0.2%
+
+Multi-threaded with 32 threads:
+  Is Prime: No
+  Divisor Count: 20
+  Execution Time: 0.000310 seconds
+  Speedup: 0.01x
+  Efficiency: 0.0%
+
+Multi-threaded with 64 threads:
+  Is Prime: No
+  Divisor Count: 20
+  Execution Time: 0.000619 seconds
+  Speedup: 0.01x
+  Efficiency: 0.0%
+
+========================================
+Results saved to prime_results.txt
+========================================
+
+========================================
+Testing number: 10000
+========================================
+
+Single-threaded execution:
+  Is Prime: No
+  Divisor Count: 25
+  Execution Time: 0.000006 seconds
+
+Multi-threaded with 2 threads:
+  Is Prime: No
+  Divisor Count: 25
+  Execution Time: 0.000043 seconds
+  Speedup: 0.14x
+  Efficiency: 7.0%
+
+Multi-threaded with 4 threads:
+  Is Prime: No
+  Divisor Count: 25
+  Execution Time: 0.000051 seconds
+  Speedup: 0.12x
+  Efficiency: 2.9%
+
+Multi-threaded with 8 threads:
+  Is Prime: No
+  Divisor Count: 25
+  Execution Time: 0.000080 seconds
+  Speedup: 0.07x
+  Efficiency: 0.9%
+
+Multi-threaded with 16 threads:
+  Is Prime: No
+  Divisor Count: 25
+  Execution Time: 0.000175 seconds
+  Speedup: 0.03x
+  Efficiency: 0.2%
+
+Multi-threaded with 32 threads:
+  Is Prime: No
+  Divisor Count: 25
+  Execution Time: 0.000360 seconds
+  Speedup: 0.02x
+  Efficiency: 0.1%
+
+Multi-threaded with 64 threads:
+  Is Prime: No
+  Divisor Count: 25
+  Execution Time: 0.000750 seconds
+  Speedup: 0.01x
+  Efficiency: 0.0%
+
+========================================
+Results saved to prime_results.txt
+========================================
+
+========================================
+Testing number: 50000
+========================================
+
+Single-threaded execution:
+  Is Prime: No
+  Divisor Count: 30
+  Execution Time: 0.000032 seconds
+
+Multi-threaded with 2 threads:
+  Is Prime: No
+  Divisor Count: 30
+  Execution Time: 0.000064 seconds
+  Speedup: 0.50x
+  Efficiency: 25.0%
+
+Multi-threaded with 4 threads:
+  Is Prime: No
+  Divisor Count: 30
+  Execution Time: 0.000045 seconds
+  Speedup: 0.71x
+  Efficiency: 17.8%
+
+Multi-threaded with 8 threads:
+  Is Prime: No
+  Divisor Count: 30
+  Execution Time: 0.000083 seconds
+  Speedup: 0.39x
+  Efficiency: 4.8%
+
+Multi-threaded with 16 threads:
+  Is Prime: No
+  Divisor Count: 30
+  Execution Time: 0.000159 seconds
+  Speedup: 0.20x
+  Efficiency: 1.3%
+
+Multi-threaded with 32 threads:
+  Is Prime: No
+  Divisor Count: 30
+  Execution Time: 0.000371 seconds
+  Speedup: 0.09x
+  Efficiency: 0.3%
+
+Multi-threaded with 64 threads:
+  Is Prime: No
+  Divisor Count: 30
+  Execution Time: 0.001004 seconds
+  Speedup: 0.03x
+  Efficiency: 0.0%
+
+========================================
+Results saved to prime_results.txt
+========================================
+
+========================================
+Testing number: 100000
+========================================
+
+Single-threaded execution:
+  Is Prime: No
+  Divisor Count: 36
+  Execution Time: 0.000068 seconds
+
+Multi-threaded with 2 threads:
+  Is Prime: No
+  Divisor Count: 36
+  Execution Time: 0.000061 seconds
+  Speedup: 1.11x
+  Efficiency: 55.7%
+
+Multi-threaded with 4 threads:
+  Is Prime: No
+  Divisor Count: 36
+  Execution Time: 0.000076 seconds
+  Speedup: 0.89x
+  Efficiency: 22.4%
+
+Multi-threaded with 8 threads:
+  Is Prime: No
+  Divisor Count: 36
+  Execution Time: 0.000138 seconds
+  Speedup: 0.49x
+  Efficiency: 6.2%
+
+Multi-threaded with 16 threads:
+  Is Prime: No
+  Divisor Count: 36
+  Execution Time: 0.000171 seconds
+  Speedup: 0.40x
+  Efficiency: 2.5%
+
+Multi-threaded with 32 threads:
+  Is Prime: No
+  Divisor Count: 36
+  Execution Time: 0.000311 seconds
+  Speedup: 0.22x
+  Efficiency: 0.7%
+
+Multi-threaded with 64 threads:
+  Is Prime: No
+  Divisor Count: 36
+  Execution Time: 0.000649 seconds
+  Speedup: 0.10x
+  Efficiency: 0.2%
+
+========================================
+Results saved to prime_results.txt
+========================================

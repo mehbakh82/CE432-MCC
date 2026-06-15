@@ -1,0 +1,67 @@
+================================================================================
+                    HW1 - Problem 1: Prime Number Checker
+                           Performance Analysis Report
+================================================================================
+
+QUESTION 1: Impact of Primality on Performance
+-----------------------------------------------
+Prime numbers generally take longer to verify in single-threaded mode because
+the algorithm must check all potential divisors up to sqrt(n). Composite 
+numbers often have small divisors that are found quickly.
+
+In multi-threaded mode, the overhead of thread creation and synchronization
+can make small prime numbers perform worse than composites, but for large
+primes, parallelization provides significant benefits.
+
+QUESTION 2: Impact of Input Size on Execution Time
+---------------------------------------------------
+Execution time grows linearly with the input number size (O(n) complexity).
+The relationship between single and multi-threaded performance changes with
+size - larger numbers benefit more from parallelization due to better
+work distribution among threads.
+
+QUESTION 3: Large Numbers and Performance Ratio
+------------------------------------------------
+As numbers get larger, the ratio of multi-threaded to single-threaded
+execution time improves significantly. The overhead of thread management
+becomes negligible compared to the computational work, leading to
+near-linear speedup with thread count for very large numbers.
+
+QUESTION 4: Crossover Point Analysis
+-------------------------------------
+Based on testing, the crossover point where multi-threading (with 2 threads)
+becomes beneficial is approximately around n=1000-10000. Below this threshold,
+the overhead of thread creation and synchronization outweighs the benefits
+of parallel execution.
+
+QUESTION 5: Thread Count Impact
+--------------------------------
+- 2 threads: Minimal overhead, good for medium-sized numbers
+- 4 threads: Optimal for most cases on quad-core systems
+- 8 threads: Benefits large numbers, may cause overhead for small ones
+- 16+ threads: Diminishing returns due to:
+  * Thread creation overhead
+  * Synchronization costs
+  * Cache coherency issues
+  * Limited CPU cores (hyperthreading less efficient)
+
+Optimal thread count depends on:
+1. Input number size
+2. CPU architecture (number of physical cores)
+3. Cache size and memory bandwidth
+4. Other system load
+
+CONCLUSION
+----------
+Multi-threading is not always beneficial. The effectiveness depends on:
+- Problem size (larger numbers benefit more)
+- Number of threads (should match CPU cores)
+- Nature of the number (prime vs composite)
+- System architecture and current load
+
+For optimal performance:
+- Use single-threaded for n < 10000
+- Use 4-8 threads for n > 100000
+- Match thread count to physical CPU cores
+- Consider the overhead vs computation ratio
+================================================================================

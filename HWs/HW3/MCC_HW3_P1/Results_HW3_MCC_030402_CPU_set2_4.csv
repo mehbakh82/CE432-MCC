@@ -1,0 +1,2 @@
+threads,throughput_input_per_sec,throughput_mbytes_per_sec,throughput_match_per_sec,latency
+4,9861071.89,468.41,7711264.54,0.00

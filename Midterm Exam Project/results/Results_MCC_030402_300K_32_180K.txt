@@ -1,0 +1,2 @@
+ExecutionTime: 51.35 ms
+NumberOfHandledCollision: 9875
